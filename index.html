@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Test de Vitesse de Frappe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Speed Typing Test</h1>
+        
+        <div id="zone-texte" class="texte-affichage"></div>
+
+        <textarea id="zone-saisie" placeholder="Commencez à taper ici pour lancer le test..." rows="4"></textarea>
+
+        <div class="stats">
+            <p>Temps : <span id="stat-timer">0</span>s</p>
+            <p>Vitesse : <span id="stat-wpm">0</span> WPM</p>
+        </div>
+
+        <div id="ecran-resultats" class="hidden">
+            <h2>Résultats Finaux</h2>
+            <p>Précision : <span id="res-precision">0</span>%</p>
+            <p>Meilleur Score Historique : <span id="res-meilleur">0</span> WPM</p>
+            <button id="btn-recommencer">Recommencer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
